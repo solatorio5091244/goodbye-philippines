@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#030615">
+    <title>New Year 2027 Fireworks</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <canvas id="fireworks"></canvas>
+
+    <div class="top-content">
+        <div class="eyebrow">✦ NEW YEAR CELEBRATION ✦</div>
+        <h1>Happy New Year!</h1>
+        <h2>2027</h2>
+
+        <div class="countdown-box">
+            <p>COUNTDOWN TO 2027</p>
+            <div id="countdown">
+                <span>00<small>Days</small></span>
+                <span>00<small>Hours</small></span>
+                <span>00<small>Minutes</small></span>
+                <span>00<small>Seconds</small></span>
+            </div>
+        </div>
+
+        <p class="hint">Tap anywhere to launch fireworks ✨</p>
+    </div>
+
+    <div class="toolbar" id="toolbar">
+
+        <button id="collapseBtn" class="collapse-btn">
+            ⚙ Controls <span id="arrow">▼</span>
+        </button>
+
+        <div class="controls" id="controls">
+
+            <button id="autoBtn" class="control-btn">
+                ▶ Auto Launch: OFF
+            </button>
+
+            <label for="colorMode">Color Mode</label>
+            <select id="colorMode">
+                <option value="random">Random Colors</option>
+                <option value="gold">Gold / White</option>
+                <option value="neon">Neon</option>
+                <option value="single">Single Color</option>
+            </select>
+
+            <div id="pickerArea" class="picker-area">
+                <label for="customColor">Choose Color</label>
+                <input type="color" id="customColor"
+                       value="#00eaff">
+            </div>
+
+            <button id="soundBtn" class="control-btn">
+                🔇 Sound: OFF
+            </button>
+
+            <button id="specialBtn" class="control-btn special">
+                🎆 Happy New Year 2027!
+            </button>
+
+            <button id="clearBtn" class="control-btn clear">
+                ✕ Clear Screen
+            </button>
+
+        </div>
+    </div>
+
+    <div class="footer">
+        Made for a sparkling New Year ✨
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
